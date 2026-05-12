@@ -13,7 +13,7 @@ class CategoriaController extends Controller
     public function index()
     {
         // Obtiene todas las categorías e incluye sus productos
-        $categorias = Categoria::with('productos')->get();
+        $categorias = Categoria::withCount('productos')->get();
  
         // Retorna la vista y le pasa la variable $categorias
         return view('categorias.index', compact('categorias'));

@@ -23,10 +23,11 @@
                         <td>{{ $categoria->id_categoria }}</td>
                         <td>{{ $categoria->descripcion }}</td>
                         <td>
-                            <span class="badge">{{ $categoria->productos->count() }}</span>
+                            <span class="badge">{{ $categoria->productos_count }}</span>
                         </td>
                     </tr>
                 @endforeach
             </tbody>
         </table>
     @endif
+@endsection
