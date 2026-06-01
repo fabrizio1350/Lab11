@@ -11,22 +11,18 @@ class ProductoSeeder extends Seeder
     {
         Producto::truncate();
  
-        $productos = [
-            // Electrónica (id_categoria = 1)
-            ['nombre' => 'Laptop HP 15',        'marca' => 'HP',       'precio' => 2500.00, 'stock' => 10, 'id_categoria' => 1],
-            ['nombre' => 'Audífonos Bluetooth', 'marca' => 'Sony',     'precio' =>  120.50, 'stock' => 25, 'id_categoria' => 1],
-            ['nombre' => 'Teclado Mecánico',    'marca' => 'Logitech', 'precio' =>  189.90, 'stock' => 15, 'id_categoria' => 1],
-            // Ropa y Accesorios (id_categoria = 2)
-            ['nombre' => 'Polo Deportivo',      'marca' => 'Adidas',   'precio' =>   45.00, 'stock' => 50, 'id_categoria' => 2],
-            ['nombre' => 'Gorra Casual',        'marca' => 'Nike',     'precio' =>   35.00, 'stock' => 30, 'id_categoria' => 2],
-            // Alimentos y Bebidas (id_categoria = 3)
-            ['nombre' => 'Café Orgánico 250g',  'marca' => 'Altomayo', 'precio' =>   18.90, 'stock' => 100, 'id_categoria' => 3],
-            ['nombre' => 'Avena Tres Ositos',   'marca' => '3 Ositos', 'precio' =>    8.50, 'stock' =>  80, 'id_categoria' => 3],
-            // Hogar y Jardín (id_categoria = 4)
-            ['nombre' => 'Lámpara LED',         'marca' => 'Philips',  'precio' =>   55.00, 'stock' =>  20, 'id_categoria' => 4],
-            // Deportes (id_categoria = 5)
-            ['nombre' => 'Pelota de Fútbol',    'marca' => 'Mikasa',   'precio' =>   79.00, 'stock' =>  40, 'id_categoria' => 5],
-        ];
+            $productos = [
+                ['nombre'=>'Laptop Gamer',       'marca'=>'HP',      'precio'=>2500.00,'stock'=>10,'id_categoria'=>1,'foto'=>'Laptop.jpg'],
+                ['nombre'=>'Audifonos Bluetooth', 'marca'=>'Sony',    'precio'=> 120.50,'stock'=>25,'id_categoria'=>1,'foto'=>'Audifono.jpg'],
+                ['nombre'=>'Teclado Mecanico',    'marca'=>'Logitech','precio'=> 189.90,'stock'=>15,'id_categoria'=>1,'foto'=>'Teclado.jpg'],
+                ['nombre'=>'Polo Brukutu',      'marca'=>'Adidas',  'precio'=>  45.00,'stock'=>50,'id_categoria'=>2,'foto'=>'Polo.jpg'],
+                ['nombre'=>'Gorra Casual',        'marca'=>'Nike',    'precio'=>  35.00,'stock'=>30,'id_categoria'=>2,'foto'=>'Gorro.jpg'],
+                ['nombre'=>'Cafe Organico 250g',  'marca'=>'Altomayo','precio'=>  18.90,'stock'=>100,'id_categoria'=>3,'foto'=>'Cafe.jpg'],
+                ['nombre'=>'Avena del abuelita',   'marca'=>'3 Ositos','precio'=>   8.50,'stock'=>80,'id_categoria'=>3,'foto'=>'Avena.jpg'],
+                ['nombre'=>'Lampara LED',         'marca'=>'Philips', 'precio'=>  55.00,'stock'=>20,'id_categoria'=>4,'foto'=>'Lampara.jpg'],
+                ['nombre'=>'Pelota de Futbol Mundial',    'marca'=>'Mikasa',  'precio'=>  79.00,'stock'=>40,'id_categoria'=>5,'foto'=>'Pelota.jpg'],
+            ];
+
  
         foreach ($productos as $prod) {
             Producto::create($prod);
